@@ -1,0 +1,151 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>GitHub Starter Kit</title>
+  <style>
+    :root {
+      --bg: #f4f6f8;
+      --text: #17202a;
+      --muted: #5f6b7a;
+      --line: #d8dee8;
+      --panel: #ffffff;
+      --accent: #1677ff;
+      --accent-soft: #e8f2ff;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      min-height: 100vh;
+      font-family: Arial, "PingFang SC", "Microsoft YaHei", sans-serif;
+      background: var(--bg);
+      color: var(--text);
+    }
+
+    main {
+      width: min(920px, calc(100vw - 32px));
+      margin: 0 auto;
+      padding: 48px 0;
+    }
+
+    header {
+      margin-bottom: 28px;
+    }
+
+    h1 {
+      margin: 0 0 10px;
+      font-size: 34px;
+      line-height: 1.2;
+    }
+
+    p {
+      margin: 0;
+      color: var(--muted);
+      line-height: 1.7;
+    }
+
+    section {
+      padding: 24px 0;
+      border-top: 1px solid var(--line);
+    }
+
+    h2 {
+      margin: 0 0 16px;
+      font-size: 20px;
+    }
+
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 12px;
+    }
+
+    .item {
+      min-height: 118px;
+      padding: 18px;
+      border: 1px solid var(--line);
+      border-radius: 8px;
+      background: var(--panel);
+    }
+
+    .item strong {
+      display: block;
+      margin-bottom: 8px;
+      font-size: 16px;
+    }
+
+    code {
+      display: block;
+      margin-top: 12px;
+      padding: 12px;
+      overflow-x: auto;
+      border-radius: 6px;
+      background: #111827;
+      color: #f8fafc;
+      font-size: 14px;
+      line-height: 1.5;
+      white-space: pre;
+    }
+
+    .status {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 6px 10px;
+      border-radius: 999px;
+      background: var(--accent-soft);
+      color: var(--accent);
+      font-weight: 700;
+      font-size: 13px;
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <header>
+      <div class="status">GitHub workflow ready</div>
+      <h1>GitHub 入门工作台</h1>
+      <p>这个仓库记录本机到 GitHub 的完整链路：登录、提交、建仓库、推送，以及日常最常用命令。</p>
+    </header>
+
+    <section>
+      <h2>已经配置好的东西</h2>
+      <div class="grid">
+        <div class="item">
+          <strong>GitHub CLI</strong>
+          <p>账号 LYR-LYYYR 已登录，可以用 gh 创建仓库和查看状态。</p>
+        </div>
+        <div class="item">
+          <strong>Git 代理</strong>
+          <p>全局 Git 代理已指向当前可用端口 3128。</p>
+        </div>
+        <div class="item">
+          <strong>默认分支</strong>
+          <p>新仓库默认分支已设置为 main。</p>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <h2>日常三步</h2>
+      <code>git status
+git add .
+git commit -m "Describe the change"
+git push</code>
+    </section>
+
+    <section>
+      <h2>第一次创建 GitHub 仓库</h2>
+      <code>git init
+git add .
+git commit -m "Initial commit"
+gh repo create repo-name --public --source=. --remote=origin --push</code>
+    </section>
+  </main>
+</body>
+</html>
